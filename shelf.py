@@ -75,20 +75,23 @@ class Shelf(BookList):
     #defining another function that can be used to print the shelves in my "case" class in the format that I want haha
     def book_titles(self):
         titles = ""
-        #for book in self:
-            #name = book.get_name()
-            #titles = titles + name + ", "
-        return None #titles[:-2]
+        for book in self:
+            name = book.get_name()
+            titles = titles + name + ", "
+        if titles.equals(""):
+            return "No books yet"
+        return titles[:-2] 
         #adding a book to a shelf, given book name and where on the shelf it should be added
     def shelve(self, book, position = None):
         if len(self.booklist) == 15:
-            return(f"{self.shelf_name} is already full. Please remove a book before you can add a new one.")
+            return(f"{self.shelf_name} is already full. Please remove a book before adding a new one.")
         if position is None:
-            super().add_book(book)
+            self.booklist.append(book)
+            return(f"{book.title} was added to the end of {self}.")
         else:
             position -= 1
             self.booklist.insert(position, book)
-        return(f"{book.title} was added to {self} at position {position}.")
+        return(f"{book.title} was added to {self} at position {position + 1}.")
     #removing a book from a shelf, given the book name
     def unshelve(self, book = None, position = None):
         if position is None and book is None:
@@ -101,13 +104,3 @@ class Shelf(BookList):
             if self.booklist.index(book) == position - 1:
                 super().remove_book(book)
             else: return(f"{book.title} is not at position {position}.")
-
-book1 = Book("Hunger Games", "Suzanne Collins", "Fiction", 100, True, 1)
-book2 = Book("Hunger Games 2", "Suzanne Collins", "Fiction", 159, True, 2)
-book3 = Book("Hunger Games 3", "Suzanne Collins", "Fiction", 300, True, 3)
-books = [book1, book2, book3]
-listwish = BookList("wish list", books)
-#shelf = ("dystopian", books)
-#listwish.add_book("soren")
-#listwish.add_book(book1)
-print(listwish)
