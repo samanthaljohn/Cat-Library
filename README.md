@@ -36,7 +36,7 @@ Cat-Library/
 
 ## Getting Started
 
-This project has no dependencies. Simply clone the repo and run the interactive prompt:
+This project has no dependencies. There is a provided, small interactive session that demonstrates some of the available features as an example of how this might be used. Simply clone the repo and run the interactive prompt:
 
 ```bash
 git clone https://github.com/samanthaljohn/Cat-Library.git
