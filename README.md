@@ -59,4 +59,6 @@ print(book_the_cat.pet())
 
 ## Book the Library Cat
 
-This project was my "Free Coding Project" in which I had to spend a number of hours before being able to get full points. I ended up finishing the main library features very early on in the project and needed something to fill the rest of my time. As a result, Book started as a silly means to and end and ultimately became a full class with her own state (happiness), behavior (petting, treats, naps), and some hidden Easter eggs, too. It became a fun way to practice more OOP and basic programming skills. As a real-life cat lover, I hope to someday have an actual fluffy brown cat named Book to reside in my future home library.
+This project was my "Free Coding Project," in which I had to spend a number of hours in order to get full credit. I finished the main library features much earlier than expected, leaving me with time to fill. As a result, Book started as a silly means to an end and ultimately became a full class with her own state (happiness), behavior (petting, treats, naps), and some hidden Easter eggs, too. It became a fun way to practice OOP and more of my basic programming skills. I ended up enjoying this project and class so much that I became a TA the following semester.
+
+As a real-life cat lover, I hope to someday have an actual fluffy brown cat named Book to reside in my future home library! 
