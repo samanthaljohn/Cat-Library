@@ -19,7 +19,7 @@ class Cat:
             return False, (f"Sorry. Your cat is NOT named Book and is NOT brown and fluffy. {self.name} is NOT allowed in this library. Please take your cat and leave.")
     #checks happiness:
     def check_happiness(self):
-        if self.is_brown_fluffy_cat_named_book():
+        if self.is_brown_fluffy_cat_named_book()[0]:
             if self.happiness == 33:
                 return f"{self.happiness}! Book is as happy as can be! Wow! She must really like you."
             elif self.happiness >= 23:
@@ -63,7 +63,7 @@ class Cat:
         if self.is_brown_fluffy_cat_named_book()[0]:
             #make sure that the booklist is a booklist object!
             if isinstance(booklist, BookList):
-                if not booklist.list:
+                if not booklist.booklist:
                     return f"Book wanted to recommend a book but the BookList is empty!!"
                 book = random.choice(booklist.list) #get a random book object
                 return f"Book thinks you should read {book.title}!"
