@@ -10,8 +10,8 @@ class Case:
         self.shelves = shelves if shelves is not None else []
     #string representation, formatted so that it returns something that looks like a book case
     def __str__(self):
-        book_case = """"""""
+        book_case = ""
         for shelf in self.shelves:
-            book_case = book_case + shelf.booklist() + "\n"
+            book_case = book_case + f"  {shelf.shelf_name}: {shelf.book_titles()}\n"
         return (f"Book case {self.case_number}:  {book_case}")
 

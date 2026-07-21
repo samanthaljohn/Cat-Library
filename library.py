@@ -9,4 +9,6 @@ class Library:
         self.cases = cases if cases is not None else []
     #create a function that can return a string, readable object of our library class
     def __str__(self):
-        return "library"
+        books = ", ".join(book.title for book in self.collection) if self.collection else "None"
+        cases_str = "\n".join(str(case) for case in self.cases) if self.cases else "None"
+        return f"Library:\nLoose books: {books}\nCases:\n{cases_str}"
