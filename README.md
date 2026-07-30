@@ -2,7 +2,7 @@
 
 A Python library management system initially intended for organizing your personal book collection — complete with books, shelves, bookcases, and wishlists — plus a very important bonus feature: **Book**, a brown, fluffy, resident library cat who judges your reading habits and occasionally leaves you notes.
 
-This project was built as my final project for **CS 111 (Intro to Programming)** at Brigham Young University in 2025.
+This project was built as my final project for **CS 111 (Intro to Programming)** in my freshman year at Brigham Young University.
 
 ## Overview
 
